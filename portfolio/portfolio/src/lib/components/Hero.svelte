@@ -221,7 +221,11 @@
 		inset: 12% -12% -8%;
 		z-index: -1;
 		border-radius: 50%;
-		background: radial-gradient(circle, color-mix(in srgb, var(--ai) 22%, transparent), transparent 68%);
+		background: radial-gradient(
+			circle,
+			color-mix(in srgb, var(--ai) 22%, transparent),
+			transparent 68%
+		);
 		filter: blur(12px);
 		transform: translateZ(-30px) translateY(8%);
 	}
